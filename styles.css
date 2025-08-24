@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.logo-Mario {
+    width: 250px;
+}
+
+.Mario-luigi {
+    height: 400px;
+}
+
+.caixa-principal {
+    width: 40%;
+}
+
+.video-mario {
+    position: fixed;
+    top: 0;
+    z-index: -1000;
+    width: 100%;
+    height: 100%;
+}
+
+video {
+    position: fixed;
+    top: 0;
+   min-width: 100%;
+   min-height: 100%;
+}
+
+.mascara-video {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(109deg, rgba(10, 12, 16, 0.99) 15%, rgba(10, 12, 16, 0.7) 50%, rgba(10, 12, 16, 0.99) 85%);
+};
+
+p {
+    color: white;
+}
+
+.titulo {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.descricao { 
+    color: white;
+    line-height: 20px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 30px;
+    background: green;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    transition: all 0.3s ease-in-out;
+    background: darkgreen;
+}
